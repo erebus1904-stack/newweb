@@ -36,7 +36,7 @@ export const seoPages = [
   { path: "guides/pmp-exam-breaks-40-70-70.html", lastmod: "2026-09-25", index: true, schema: ["Article", "BreadcrumbList"] },
   { path: "guides/pmp-application-without-project-manager-title.html", lastmod: "2026-10-14", index: true, schema: ["Article", "BreadcrumbList"] },
   { path: "guides/pmp-exam-accommodations.html", lastmod: "2026-09-23", index: true, schema: ["Article", "BreadcrumbList"] },
-  { path: "guides/pmp-35-hour-training-rules-2026.html", lastmod: "2026-09-29", index: true, schema: ["Article", "BreadcrumbList"] },
+  { path: "guides/pmp-35-hour-training-rules-2026.html", lastmod: "2026-12-14", index: true, schema: ["Article", "BreadcrumbList"] },
   { path: "guides/pm-prepcast-closing-2026.html", lastmod: "2026-09-29", index: true, schema: ["Article", "BreadcrumbList"] },
   { path: "guides/ai-pmp-capm-study-without-cheating.html", lastmod: "2026-09-20", index: true, schema: ["Article", "BreadcrumbList"] },
   { path: "guides/pmp-exam-retake-protection.html", lastmod: "2026-08-28", index: true, schema: ["Article", "BreadcrumbList"] },

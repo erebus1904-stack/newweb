@@ -36,10 +36,10 @@ const seoMap = read("_private/seo-page-map.mjs");
 const sitemap = read("sitemap.xml");
 const longGuideCheck = read("_private/verify-long-guide-content.mjs");
 
-requireMatch(training, /<title>PMP 35-Hour Training Rules Change December 1, 2026 \| PassGrid<\/title>/, "Training guide title is missing.");
-requireMatch(training, /<h1>PMP 35-Hour Training Rules Change December 1, 2026: What Still Qualifies\?<\/h1>/, "Training guide H1 is missing.");
+requireMatch(training, /<title>PMP 35-Hour Training Rules: What Qualifies Now \| PassGrid<\/title>/, "Training guide title is missing.");
+requireMatch(training, /<h1>PMP 35-Hour Training Rules: What Qualifies Now\?<\/h1>/, "Training guide H1 is missing.");
 requireMatch(training, new RegExp(`<link rel="canonical" href="${trainingUrl.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}"`), "Training guide canonical is missing.");
-requireMatch(training, /Starting (?:on )?(?:December 1|1 December), 2026/i, "Training guide does not state the effective date.");
+requireMatch(training, /Since December 1, 2026/i, "Training guide does not describe the rule as in effect.");
 requireMatch(training, /live[^.]{0,180}(?:instructor-led|class)[^.]{0,220}Authorized Training Partner/i, "Training guide does not explain the live-class restriction.");
 requireMatch(training, /self-paced[^.]{0,180}(?:any organization|no change)/i, "Training guide does not preserve self-paced eligibility.");
 requireMatch(training, /China Registered Education Provider \(REP\)/, "Training guide omits the China REP route.");
@@ -53,8 +53,8 @@ requireMatch(training, /https:\/\/www\.pmi\.org\/blog\/why-train-for-the-pmp-wit
 requireMatch(training, /"@type": "Article"/, "Training guide Article schema is missing.");
 requireMatch(training, /"@type": "BreadcrumbList"/, "Training guide BreadcrumbList schema is missing.");
 requireMatch(training, /"datePublished": "2026-09-01"/, "Training guide publication date is missing.");
-requireMatch(training, /"dateModified": "2026-09-29"/, "Training guide modification date is stale.");
-requireMatch(training, /Last reviewed: <time datetime="2026-09-29">September 29, 2026<\/time>/, "Training guide visible review date is stale.");
+requireMatch(training, /"dateModified": "2026-12-14"/, "Training guide modification date is stale.");
+requireMatch(training, /Last reviewed: <time datetime="2026-12-14">December 14, 2026<\/time>/, "Training guide visible review date is stale.");
 requireMatch(training, /Expired CAPM[^<]{0,180}(?:does not|cannot)/i, "Training guide must explain expired CAPM status.");
 requireMatch(training, /Suspended CAPM[^<]{0,180}renew/i, "Training guide must explain suspended CAPM status.");
 requireMatch(training, /(?:does not|not) waive[^<]{0,140}(?:experience|education)/i, "Training guide must preserve other PMP eligibility requirements.");
@@ -128,12 +128,12 @@ for (const path of [trainingPath, prepcastPath]) {
 }
 
 requireMatch(seoMap, /guides\/pmp-vs-capm\.html", lastmod: "2026-09-29", index: true, schema: \["Article", "BreadcrumbList"\]/, "SEO map has a stale PMP/CAPM comparison date.");
-requireMatch(seoMap, /guides\/pmp-35-hour-training-rules-2026\.html", lastmod: "2026-09-29", index: true, schema: \["Article", "BreadcrumbList"\]/, "SEO map is missing the training guide.");
+requireMatch(seoMap, /guides\/pmp-35-hour-training-rules-2026\.html", lastmod: "2026-12-14", index: true, schema: \["Article", "BreadcrumbList"\]/, "SEO map is missing the training guide.");
 requireMatch(seoMap, /guides\/pm-prepcast-closing-2026\.html", lastmod: "2026-09-29", index: true, schema: \["Article", "BreadcrumbList"\]/, "SEO map is missing the PrepCast guide.");
 requireMatch(seoMap, /guides\/pmp-2026-exam-version\.html", lastmod: "2026-09-16", index: true, schema: \["Article", "BreadcrumbList"\]/, "SEO map has a stale PMP material-guide date.");
 requireMatch(seoMap, /guides\/pmp-2026-exam-experience\.html", lastmod: "2026-10-14", index: true, schema: \["Article", "BreadcrumbList"\]/, "SEO map has a stale PMP experience-guide date.");
 requireMatch(seoMap, /guides\/udemy-60-pmp-pdus-renewal\.html", lastmod: "2026-09-01", index: true, schema: \["Article", "BreadcrumbList"\]/, "SEO map has a stale PMP PDU-guide date.");
-requireMatch(sitemap, new RegExp(`<loc>${trainingUrl.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}</loc><lastmod>2026-09-29</lastmod>`), "Sitemap is missing the training guide.");
+requireMatch(sitemap, new RegExp(`<loc>${trainingUrl.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}</loc><lastmod>2026-12-14</lastmod>`), "Sitemap is missing the updated training guide.");
 requireMatch(sitemap, /<loc>https:\/\/starrycesium\.com\/guides\/pmp-2026-exam-version\.html<\/loc><lastmod>2026-09-16<\/lastmod>/, "Sitemap has a stale PMP material-guide date.");
 requireMatch(sitemap, /<loc>https:\/\/starrycesium\.com\/guides\/pmp-vs-capm\.html<\/loc><lastmod>2026-09-29<\/lastmod>/, "Sitemap has a stale PMP/CAPM comparison date.");
 requireMatch(sitemap, new RegExp(`<loc>${prepcastUrl.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}</loc><lastmod>2026-09-29</lastmod>`), "Sitemap is missing the PrepCast guide.");
