@@ -52,6 +52,8 @@ requirePattern(sourceRegister, /review trigger/i, "source register missing revie
 const pages = [
   {
     file: "guides/pmp-vs-capm.html",
+    reviewDate: "2026-09-29",
+    reviewLabel: "September 29, 2026",
     checks: [
       [/PMP vs CAPM decision table/i, "missing PMP vs CAPM decision table"],
       [/If you are still unsure/i, "missing conservative route for uncertain readers"],
@@ -61,9 +63,10 @@ const pages = [
   },
   {
     file: "guides/pmp-2026-exam-version.html",
-    reviewDate: "2026-09-16",
-    reviewLabel: "September 16, 2026",
+    reviewDate: "2026-12-15",
+    reviewLabel: "December 15, 2026",
     checks: [
+      [/December 31, 2026 access deadline/i, "missing legacy prep access deadline"],
       [/on or after July 9, 2026/i, "missing post-launch exam-date answer"],
       [/People[^<]*33%/i, "missing July 2026 People weighting"],
       [/Process[^<]*41%/i, "missing July 2026 Process weighting"],
